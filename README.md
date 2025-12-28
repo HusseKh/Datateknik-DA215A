@@ -1,10 +1,21 @@
-# Datateknik-DA215A
-Computer Technology
-Kursen innehåller:
-enchipsdatorns funktion
-assembly- och C-programmering
-data- och telekommunikationsteknikens historia och terminologi
-elektro-, digital- och telekommunikationsteknikens grundkoncept
-användning av enchipsdator och dess möjligheter och begränsningar
-principer för digitalisering av generella former av information och data
-principer för kommunikation med digitala signaler
+Computer Technology (DA215A)
+
+This course focused on the fundamentals of computer technology with an emphasis on embedded systems and digital communication.
+
+The course covered:
+
+How a single-chip computer (microcontroller) works
+
+Programming in Assembly and C
+
+Basic concepts in electronics, digital systems, and telecommunications
+
+History and terminology within data and telecommunication technology
+
+Practical use of microcontrollers, including their capabilities and limitations
+
+Principles of digitalization of data and information
+
+Fundamentals of digital signal communication
+
+The course combined theoretical knowledge with practical work, providing a solid foundation for further studies in embedded systems, low-level programming, and digital communication.
